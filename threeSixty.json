@@ -1,0 +1,50 @@
+{
+  "version": "3.105.35604.0",
+  "course_id": "6dwtuGm7fj8",
+  "title": "MacaronMastery",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Macaron Mastery"
+    },
+    {
+      "title": "Kitchen Exploration"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6FAXZ5y8ndE",
+      "title": "Macaron Mastery",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6dYC71XlfKW",
+      "title": "Interactive Kitchen",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6rFkfPL1Yxv",
+      "title": "Instructions",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6nC5VnYAsEN",
+      "title": "360 Kitchen Scene",
+      "scene_index": "2.1"
+    },
+    {
+      "id": "6RJTEV2b5oi",
+      "title": "Congratulations!",
+      "scene_index": "2.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 658
+  },
+  "stage": {
+    "width": 720,
+    "height": 540
+  }
+}
